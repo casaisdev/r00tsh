@@ -12,8 +12,6 @@ https://r00tsh.martincasais.com
 
 ![r00tsh terminal preview](./public/og-image.png)
 
-`GIF placeholder:` `docs/r00tsh-demo.gif`
-
 ## Features
 
 - Terminal-only OS simulation with CRT/glow visual style and boot sequence
@@ -42,20 +40,20 @@ This keeps high-frequency UI concerns in React components and simulation behavio
 
 ## Key Modules
 
-- [Terminal.tsx](C:\Users\0xfff\Desktop\aa\terminalss\components\Terminal.tsx): terminal UI, input loop, autocomplete interaction, top/editor modes, reboot transition
-- [BootSequence.tsx](C:\Users\0xfff\Desktop\aa\terminalss\components\BootSequence.tsx): startup cinematic and system boot reveal
-- [Editor.tsx](C:\Users\0xfff\Desktop\aa\terminalss\components\Editor.tsx): nano-like in-terminal editor surface
-- [commands.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\commands.ts): parser/dispatcher and command handlers
-- [shell.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\shell.ts): shell session state, prompt, env, history, user context, remote stack
-- [filesystem.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\filesystem.ts): simulated Unix tree, metadata helpers, mutable FS operations
-- [network.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\network.ts): host map, SSH targets, ping/curl/netstat/route/DNS simulation
-- [processes.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\processes.ts): dynamic process simulation, kill behavior, top snapshots
-- [services.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\services.ts): service registry/state, status/start/stop/restart, journal sources
-- [permissions.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\permissions.ts): user/group model and read/write/execute checks
-- [missions.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\missions.ts): mission definitions, progression, hints, answer validation
-- [packages.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\packages.ts): fake package manager and installable tool payloads
-- [osState.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\osState.ts): browser persistence and factory reset lifecycle
-- [lore.ts](C:\Users\0xfff\Desktop\aa\terminalss\lib\lore.ts): canonical narrative constants and story context
+- [Terminal.tsx](components/Terminal.tsx): terminal UI, input loop, autocomplete interaction, top/editor modes, reboot transition
+- [BootSequence.tsx](components/BootSequence.tsx): startup cinematic and system boot reveal
+- [Editor.tsx](components/Editor.tsx): nano-like in-terminal editor surface
+- [commands.ts](lib/commands.ts): parser/dispatcher and command handlers
+- [shell.ts](lib/shell.ts): shell session state, prompt, env, history, user context, remote stack
+- [filesystem.ts](lib/filesystem.ts): simulated Unix tree, metadata helpers, mutable FS operations
+- [network.ts](lib/network.ts): host map, SSH targets, ping/curl/netstat/route/DNS simulation
+- [processes.ts](lib/processes.ts): dynamic process simulation, kill behavior, top snapshots
+- [services.ts](lib/services.ts): service registry/state, status/start/stop/restart, journal sources
+- [permissions.ts](lib/permissions.ts): user/group model and read/write/execute checks
+- [missions.ts](lib/missions.ts): mission definitions, progression, hints, answer validation
+- [packages.ts](lib/packages.ts): fake package manager and installable tool payloads
+- [osState.ts](lib/osState.ts): browser persistence and factory reset lifecycle
+- [lore.ts](lib/lore.ts): canonical narrative constants and story context
 
 ## Command Examples
 
